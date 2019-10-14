@@ -10,4 +10,6 @@ then `npm i`
 You can now use the following ops to get the OSC data<br>
  `Ops.Net.WebSocket.WebSocket` url should be set to `ws://localhost:8000`<br>
 ` Ops.Devices.OSC.OscNumber`<br>
+` Ops.Devices.OSC.OscNumbers`<br>
+` Ops.Devices.OSC.OscArray`<br>
 ` Ops.Devices.OSC.OscMessage` 
